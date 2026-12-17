@@ -1792,5 +1792,14 @@
     ],
     "isVideo": true,
     "date": "2026-12-15T09:30:03.897Z"
+  },
+  {
+    "title": "xkcd: Internet Friends",
+    "url": "https://xkcd.com/3338/",
+    "tags": [
+      "internet"
+    ],
+    "isVideo": false,
+    "date": "2026-12-17T11:00:03.264Z"
   }
 ]
